@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://izylaw.com/#website",
+  "name": "IzyLaw",
+  "url": "https://izylaw.com",
+  "description": "IzyLaw — Your Legal Team's AI Co-Pilot. AI-powered matter analysis in one workspace.",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://izylaw.com/#organization"
+  },
+  "inLanguage": "en"
+}

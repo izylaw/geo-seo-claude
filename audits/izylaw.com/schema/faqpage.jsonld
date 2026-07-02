@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://izylaw.com/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is IzyLaw?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "IzyLaw is an AI co-pilot and matter-management platform for legal teams. It analyzes matters, surfaces risks and deadlines, generates practice-area task checklists, and keeps a 7-year audit trail — all in one workspace. Your documents stay in your existing Google Drive or OneDrive, so there is no data migration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does IzyLaw's AI matter analysis work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When you set up a matter, IzyLaw's AI reviews the linked documents to flag risks, surface missing documents, and score complexity, giving you full visibility from day one. You control what the AI can see, and you always have the final word — every AI insight is logged and attributed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does IzyLaw require data migration?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. IzyLaw connects to your existing Google Drive or OneDrive and reads your files in place. There is no data migration and no complex onboarding — you link your drive and the AI begins working with your matters."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my firm's data secure with IzyLaw?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "IzyLaw uses role-based access controls so each team member sees only what they should, and it maintains a full 7-year audit trail on every matter, logging each decision and attributing every AI insight — built for the day you need to prove your work."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does IzyLaw help with deadlines?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "IzyLaw ties court dates, filing deadlines, and follow-ups to their matters and syncs them to your calendar, so critical dates are always visible. It also auto-generates practice-area task checklists the moment a matter is created so no step is overlooked."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is IzyLaw available yet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "IzyLaw is currently pre-launch. You can join the waitlist for priority access and an extended free trial, or apply to the Launch Partner Program to help shape the product with founding-member pricing."
+      }
+    }
+  ]
+}

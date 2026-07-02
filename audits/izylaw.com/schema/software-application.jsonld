@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://izylaw.com/#software",
+  "name": "IzyLaw",
+  "url": "https://izylaw.com",
+  "description": "AI-powered legal matter-management workspace. IzyLaw analyzes matters, surfaces risks and deadlines, auto-generates practice-area checklists, and maintains a 7-year audit trail — with documents staying in Google Drive or OneDrive (no migration).",
+  "applicationCategory": "BusinessApplication",
+  "applicationSubCategory": "Legal Practice Management Software",
+  "operatingSystem": "Web",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://izylaw.com/#organization"
+  },
+  "featureList": [
+    "AI-powered matter analysis (risks, deadlines, complexity scoring)",
+    "Automated practice-area task checklists",
+    "Deadline and calendar management tied to matters",
+    "Document integration with Google Drive and OneDrive (no migration)",
+    "Role-based team access controls",
+    "7-year audit trail with attributed AI insights"
+  ]
+}

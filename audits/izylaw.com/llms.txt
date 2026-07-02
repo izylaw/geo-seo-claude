@@ -1,0 +1,22 @@
+# IzyLaw
+
+> IzyLaw is an AI co-pilot and matter-management platform for legal teams. It analyzes matters, surfaces risks and deadlines, generates practice-area task checklists, and keeps a full 7-year audit trail — all in one workspace, with documents staying in your existing Google Drive or OneDrive (no data migration).
+
+IzyLaw is currently pre-launch and accepting waitlist and Launch Partner signups.
+
+## Key facts
+
+- **Product:** AI-powered legal matter-management workspace ("Your Legal Team's AI Co-Pilot").
+- **Core capabilities:** AI matter analysis (risks, deadlines, complexity scoring), auto-generated practice-area checklists, deadline & calendar management, document integration without migration, role-based team access, and a 7-year audit trail attributing every AI insight.
+- **Document integration:** Connects to Google Drive or OneDrive and reads files in place — no migration required.
+- **Control model:** The user controls what the AI sees and always has the final word; AI insights are logged and attributed.
+- **Status:** Pre-launch. Founding-member pricing and a Launch Partner Program are available.
+
+## Pages
+
+- [Home](https://izylaw.com): Product overview, capabilities, how-it-works, and waitlist signup.
+- [Launch Partner Program](https://izylaw.com/partner): Apply to be a founding Launch Partner (priority access, extended free trial, product input).
+
+## Contact
+
+- Waitlist and Launch Partner signup available on the site.

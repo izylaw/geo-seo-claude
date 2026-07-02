@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://izylaw.com/#organization",
+  "name": "IzyLaw",
+  "url": "https://izylaw.com",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://izylaw.com/images/izylaw-logo.svg"
+  },
+  "description": "IzyLaw is an AI co-pilot and matter-management platform for legal teams — AI matter analysis, automated practice-area checklists, deadline management, and a 7-year audit trail, with documents staying in Google Drive or OneDrive (no migration).",
+  "slogan": "Your Legal Team's AI Co-Pilot",
+  "founder": {
+    "@type": "Person",
+    "name": "FILL_IN_FOUNDER_NAME",
+    "sameAs": [
+      "FILL_IN_FOUNDER_LINKEDIN_URL"
+    ]
+  },
+  "sameAs": [
+    "FILL_IN_LINKEDIN_COMPANY_URL",
+    "FILL_IN_TWITTER_X_URL",
+    "FILL_IN_CRUNCHBASE_URL"
+  ],
+  "knowsAbout": [
+    "Legal matter management",
+    "Legal practice management software",
+    "AI for law firms",
+    "Legal document analysis",
+    "Legal deadline and docket management"
+  ]
+}
